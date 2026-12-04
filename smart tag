@@ -1,1 +1,22 @@
+# Introduction
+
+Welcome to the Smart Tags Manual. This comprehensive guide is designed to help you understand and utilize Smart Tags, a proprietary customer tagging technology developed by Hyperface specifically for banks.
+
+By leveraging Smart Tags, banks can streamline various credit card management and offer management services, enhancing their ability to efficiently manage customer accounts and improve overall operational efficiency.
+
+# What are Smart Tags?
+
+Smart Tags is an advanced, user-friendly tagging system that allows banks to categorize and manage customer credit card accounts.
+
+This technology enables you to attach or detach tags to accounts in your backend database, offering a flexible and efficient way to handle a wide range of banking needs.
+
+Whether you're managing offer eligibility, blacklisting accounts, or conducting in-depth analytics, Smart Tags provide a robust solution for enhancing your customer management capabilities.
+
+Smart Tags come in two variants:
+
+**1. Manual Smart Tags** – This variant allows users to upload an Excel sheet of accounts and apply the necessary tags to those accounts. It's a straightforward plug-and-play solution that simplifies the tagging process.
+
+**2. Automated Smart Tags** – This variant eliminates the need for manual uploads. By running a few queries, you can fetch accounts directly from the database and perform the required tagging operations automatically. This feature is ideal for users who need to process large volumes of data quickly and efficiently.
+
+**By the end of this manual, you will have a thorough understanding of how to implement and utilize Smart Tags to enhance your bank's credit card management and offer management processes. Let's get started!**
 
