@@ -1,3 +1,4 @@
+
 {
   "$schema": "https://mintlify.com/docs.json",
   "name": "Hyperface Documentation",
@@ -51,7 +52,14 @@
             ]
           }
         ]
+      },
+      {
+        "group": "Smart Tags",
+        "pages": [
+          "smart-tags/introduction"
+        ]
       }
     ]
   }
 }
+```
